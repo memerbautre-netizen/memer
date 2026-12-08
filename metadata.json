@@ -1,0 +1,6 @@
+{
+  "name": "Dempsey Smash: Elemental Boxing",
+  "description": "Game tinju 2D bergaya anime dengan sistem Gacha Elemen, evolusi Aura, Sarung Tinju bertingkat, dan teknik Dempsey Smash.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
